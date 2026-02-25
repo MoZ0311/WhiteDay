@@ -1,0 +1,60 @@
+.object_window {
+    background-color: rgba(255, 247, 217, 0.8);
+    border-width: 5px;
+    border-radius: 32px;
+    border-color: rgb(128, 128, 128);
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 0s;
+}
+
+.object_window.moved {
+    translate: 0 -300px;
+    scale: 0.5;
+    transition-delay: 0s;
+}
+
+.unity-button {
+    width: 350px;
+    height: 100px;
+    border-radius: 16px;
+    font-size: 60px;
+    border-width: 0;
+    border-bottom-width: 6px;
+    transition-duration: 0.1s;
+    background-color: rgb(224, 224, 224);
+}
+
+.unity-button:hover {
+    background-color: rgb(238, 238, 238);
+}
+
+.unity-button:active {
+    border-bottom-width: 0;
+    translate: 0 4px;
+}
+
+#Background.kitchen {
+    translate: -1920px 0;
+}
+
+#Background.station {
+    translate: -3840px 0;
+}
+
+#Girl.moved {
+    translate: -700px 0;
+}
+
+#ObjectWindowGroupe.moved {
+    translate: 0 -400px;
+}
+
+#Description.moved {
+    translate: -800px 0;
+}
+
+.hidden {
+    opacity: 0;
+    display: none;
+}

@@ -1,0 +1,53 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI_Resources/UI.uss?fileID=7433441132597879392&amp;guid=da739e67a5b0eff429f0bdf1e5f27cfb&amp;type=3#UI" />
+    <ui:VisualElement name="Background" style="flex-grow: 1; flex-direction: row; flex-shrink: 1; width: 300%; transition-duration: 1s; transition-timing-function: ease-in-out;">
+        <ui:VisualElement style="background-image: url(&quot;project://database/Assets/Sprites/background_station.jpg?fileID=21300000&amp;guid=cdec023642f764841b084d9b4412071d&amp;type=3#background_station&quot;); width: 100%; flex-direction: column-reverse;">
+            <ui:Label text="2/14" style="position: absolute; top: 0; left: 20px; right: auto; bottom: auto; font-size: 120px; color: rgb(0, 0, 0); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); -unity-text-outline-width: 2px; -unity-text-outline-color: rgb(255, 255, 255); -unity-font-style: bold;">
+                <ui:Label text="バレンタインデー" style="-unity-font-style: bold; font-size: 44px; margin-top: 128px;" />
+            </ui:Label>
+            <ui:VisualElement name="Girl" class="moved" style="background-image: url(&quot;project://database/Assets/Sprites/Girl_01.png?fileID=21300000&amp;guid=77d0c0129b59b1e4c90221eb8a860e66&amp;type=3#Girl_01&quot;); width: 460px; height: 460px; bottom: 128px; left: 256px; transition-timing-function: ease-in-out; transition-duration: 1s;" />
+            <ui:VisualElement name="SpeechBubble" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/speech-bubble.png?fileID=4766737216949424476&amp;guid=188e7ce3fdb869c48add8780c822192a&amp;type=3#speech-bubble&quot;); position: absolute; min-width: 128px; min-height: 128px; top: 580px; left: 640px; align-items: center; justify-content: center; display: none;">
+                <ui:Label text="ここにテキストが入るんです&#10;あああああ" name="SpeechText" style="margin-top: 16px; margin-right: 32px; margin-bottom: 16px; margin-left: 48px; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 60px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Humour-Normal.otf?fileID=12800000&amp;guid=361779d37930257429216fa28a8ec922&amp;type=3#Humour-Normal&quot;); -unity-paragraph-spacing: -80px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="background-image: url(&quot;project://database/Assets/Sprites/background_station.png?fileID=21300000&amp;guid=ab0b664dc37f5ee43b3fbfa00721bc89&amp;type=3#background_station&quot;); flex-grow: 1; width: 100%; transition-delay: 0.4s;">
+            <ui:Label text="3/13" style="position: absolute; top: 0; left: 20px; right: auto; bottom: auto; font-size: 120px; color: rgb(0, 0, 0); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); -unity-text-outline-width: 2px; -unity-text-outline-color: rgb(255, 255, 255); -unity-font-style: bold;">
+                <ui:Label text="ホワイトデー前日" style="-unity-font-style: bold; font-size: 44px; margin-top: 128px;" />
+            </ui:Label>
+            <ui:VisualElement name="Description" style="flex-grow: 1; position: absolute; background-color: rgba(0, 0, 0, 0.8); border-top-right-radius: 16px; border-bottom-right-radius: 16px; transition-timing-function: ease-in-out; transition-duration: 0.3s; bottom: 8px;">
+                <ui:Label text="Spaceキーでお返しを大きくできる&#10;良い感じのところで完成ボタンを押そう" style="color: rgb(255, 255, 255); font-size: 40px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 16px; padding-right: 16px; padding-bottom: 16px; padding-left: 16px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); -unity-paragraph-spacing: 32px;" />
+            </ui:VisualElement>
+            <ui:Label text="要求:n倍返し" name="Target" style="justify-content: center; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PopRumKiwi-Telop.otf?fileID=12800000&amp;guid=7bee990c57aea884bb09cf25809c374b&amp;type=3#PopRumKiwi-Telop&quot;); font-size: 140px; -unity-text-align: middle-center; top: 80px; -unity-text-outline-color: rgb(255, 255, 255); -unity-text-outline-width: 2px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="Station" style="background-image: url(&quot;project://database/Assets/Sprites/background_station.jpg?fileID=21300000&amp;guid=cdec023642f764841b084d9b4412071d&amp;type=3#background_station&quot;); width: 100%; flex-direction: column-reverse;">
+            <ui:Label text="3/14" style="position: absolute; top: 0; left: 20px; right: auto; bottom: auto; font-size: 120px; color: rgb(0, 0, 0); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); -unity-text-outline-width: 2px; -unity-text-outline-color: rgb(255, 255, 255); -unity-font-style: bold;">
+                <ui:Label text="ホワイトデー" style="-unity-font-style: bold; font-size: 44px; margin-top: 128px;" />
+            </ui:Label>
+            <ui:VisualElement name="ResultGirl" style="background-image: url(&quot;project://database/Assets/Sprites/Girl_01.png?fileID=21300000&amp;guid=77d0c0129b59b1e4c90221eb8a860e66&amp;type=3#Girl_01&quot;); width: 460px; height: 460px; transition-timing-function: ease-in-out; transition-duration: 1s; left: 256px; bottom: 128px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="Base" style="flex-grow: 1; flex-direction: row; align-items: center; justify-content: space-around; position: absolute; top: 0; left: 0; right: 0; bottom: 0;">
+        <ui:VisualElement name="ObjectWindowGroupe" style="flex-direction: row; flex-grow: 1; align-items: center; justify-content: space-around; transition-timing-function: ease-in-out; transition-duration: 0.3s;">
+            <ui:VisualElement name="ReferenceWindow" class="object_window moved" style="width: 500px; height: 500px;">
+                <ui:VisualElement name="Chocolate" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/chocolate_box.png?fileID=21300000&amp;guid=d9c703e3812b9404d836d25068f3e5c6&amp;type=3#chocolate_box&quot;); scale: 0.45 0.45;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="ReturnWindow" class="object_window moved" style="width: 500px; height: 500px; display: none;">
+                <ui:VisualElement name="Cookie" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Sprites/cookie_box.png?fileID=21300000&amp;guid=903662ba0d2a3794cb75e9cc31cf12e8&amp;type=3#cookie_box&quot;); scale: 0.2 0.2;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:Label text="2.25倍!!" name="Result" style="-unity-text-align: upper-center; position: absolute; align-self: center; font-size: 108px; color: rgb(255, 255, 255); -unity-text-outline-width: 2px; -unity-text-outline-color: rgb(0, 0, 0); bottom: 60px; display: none; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PopRumKiwi-Telop.otf?fileID=12800000&amp;guid=7bee990c57aea884bb09cf25809c374b&amp;type=3#PopRumKiwi-Telop&quot;); padding-left: 80px;">
+        <ui:Label text="このお返しは…" style="bottom: 120px;" />
+        <ui:Label name="ErrorText" text="誤差???" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 64px; -unity-text-align: upper-right; display: flex; position: absolute; right: -180px; top: 40px; color: rgb(255, 0, 0);" />
+    </ui:Label>
+    <ui:VisualElement style="position: absolute; align-self: center; flex-direction: row; width: 100%; justify-content: space-around; bottom: 0; margin-bottom: 80px; display: flex;">
+        <ui:Label text="YOU DUMPED" name="DumpedText" class="hidden" style="position: absolute; background-color: rgba(0, 0, 0, 0.95); color: rgb(204, 0, 0); -unity-text-align: middle-center; font-size: 150px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); height: 360px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; left: 0; right: 0; top: auto; bottom: 256px; transition-timing-function: ease-in-out; transition-duration: 0.75s; display: flex; flex-direction: column-reverse;">
+            <ui:Label text="-あなたはフラれました-" style="font-size: 60px; color: rgb(191, 191, 191);" />
+        </ui:Label>
+        <ui:Label text="YOU MARRIED" name="MarriedText" class="hidden" style="position: absolute; background-color: rgba(0, 0, 0, 0.95); color: rgb(204, 204, 0); -unity-text-align: middle-center; font-size: 150px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); height: 360px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; left: 0; right: 0; top: auto; bottom: 256px; transition-timing-function: ease-in-out; transition-duration: 0.75s; display: flex; flex-direction: column-reverse;">
+            <ui:Label text="-二人は末永く幸せに暮らしました-" style="font-size: 60px; color: rgb(213, 213, 158);" />
+        </ui:Label>
+        <ui:Button text="完成!!" name="JudgeButton" style="-unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); display: none;" />
+        <ui:Button text="OK" name="OKButton" style="height: 80px; width: 280px; right: 20px; position: absolute; top: -40px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/Mamelon-3.5-Hi-Regular.otf?fileID=12800000&amp;guid=c942312e712c3d842be5eafcd97e8b1e&amp;type=3#Mamelon-3.5-Hi-Regular&quot;); display: none;" />
+    </ui:VisualElement>
+</ui:UXML>

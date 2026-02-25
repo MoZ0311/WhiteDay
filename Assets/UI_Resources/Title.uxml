@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI_Resources/UI.uss?fileID=7433441132597879392&amp;guid=da739e67a5b0eff429f0bdf1e5f27cfb&amp;type=3#UI" />
+    <ui:VisualElement style="flex-grow: 1; align-items: center; justify-content: flex-end; background-image: url(&quot;project://database/Assets/Sprites/Title.jpg?fileID=21300000&amp;guid=129aaa6b31e819c4084a61f0576ed633&amp;type=3#Title&quot;); background-size: 100% 110%;">
+        <ui:Button text="START" name="StartButton" style="translate: 0 -80px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/PopRumKiwi-Telop.otf?fileID=12800000&amp;guid=7bee990c57aea884bb09cf25809c374b&amp;type=3#PopRumKiwi-Telop&quot;);" />
+    </ui:VisualElement>
+</ui:UXML>
